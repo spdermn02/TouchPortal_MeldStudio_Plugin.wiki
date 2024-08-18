@@ -27,7 +27,7 @@ Show the specified scene selected in the dropdown
 * Scene list as created in Meld Studio (displays `Name - Id` since Meld Studio allows the same name on multiple scenes)
 
 ### Toggle Record
-Turn On/Off Recording inside Meld Studio
+Turn On/Off Recording in Meld Studio
 
 ![Toggle Record Action](https://github.com/user-attachments/assets/ce62bba9-b5fd-4f83-afc8-8882dda660a4)
 
