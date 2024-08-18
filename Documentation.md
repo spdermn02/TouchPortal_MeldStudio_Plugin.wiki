@@ -12,3 +12,11 @@
 
 ---
 ## Available Actions
+
+### Take Screenshot
+
+### Show Scene
+
+### Toggle Record
+
+### Toggle Stream
