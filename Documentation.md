@@ -14,28 +14,24 @@
 ## Available Actions
 
 ### Take Screenshot
+Take a screenshot of the current displayed content inside Meld Studio
 
 ![Take Screenshot Action](https://github.com/user-attachments/assets/566dc883-2f68-4fe6-b0e4-d9781969fc9e)
 
-Take a screenshot of the current displayed content inside Meld Studio
-
 ### Show Scene
+Show the specified scene selected in the dropdown
 
 ![Show Scene Action](https://github.com/user-attachments/assets/9c0ddfc0-2750-4226-8ce8-65106fabec83)
 
-Show the specified scene selected in the dropdown
 #### Properties
 * Scene list as created in Meld Studio (displays `Name - Id` since Meld Studio allows the same name on multiple scenes)
 
 ### Toggle Record
+Turn On/Off Recording inside Meld Studio
 
 ![Toggle Record Action](https://github.com/user-attachments/assets/ce62bba9-b5fd-4f83-afc8-8882dda660a4)
 
-Turn On/Off Recording inside Meld Studio
-
 ### Toggle Stream
+Turn On/Off Streaming in Meld Studio
 
 ![Toggle Stream Action](https://github.com/user-attachments/assets/fbab58b7-3f4a-4361-9a4b-028e21da4b50)
-
-
-Turn On/Off Streaming in Meld Studio
