@@ -7,4 +7,4 @@
 
 ## Plugin Settings
 
-* **Allow Pre-Release of Plugin** - default: Off - If this is toggled On, then any pre-release releases of this plugin, would be considered when determining if there is a new update or not.
+* **Allow Pre-Release of Plugin** - default: Off - If this is toggled On, then releases marked as pre-releases, would be considered when determining if there is a new update or not.
