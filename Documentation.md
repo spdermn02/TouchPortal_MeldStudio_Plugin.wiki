@@ -15,6 +15,8 @@
 
 ### Take Screenshot
 
+![Take Screenshot](https://github.com/user-attachments/assets/566dc883-2f68-4fe6-b0e4-d9781969fc9e)
+
 Take a screenshot of the current displayed content inside Meld Studio
 
 ### Show Scene
