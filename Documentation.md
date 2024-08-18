@@ -15,8 +15,16 @@
 
 ### Take Screenshot
 
+Take a screenshot of the current displayed content inside Meld Studio
+
 ### Show Scene
+
+Show the specified scene selected in the dropdown
 
 ### Toggle Record
 
+Turn On/Off Recording inside Meld Studio
+
 ### Toggle Stream
+
+Turn On/Off Streaming in Meld Studio
