@@ -29,8 +29,13 @@ Show the specified scene selected in the dropdown
 
 ### Toggle Record
 
+![Toggle Record Action](https://github.com/user-attachments/assets/ce62bba9-b5fd-4f83-afc8-8882dda660a4)
+
 Turn On/Off Recording inside Meld Studio
 
 ### Toggle Stream
+
+![Toggle Stream Action](https://github.com/user-attachments/assets/fbab58b7-3f4a-4361-9a4b-028e21da4b50)
+
 
 Turn On/Off Streaming in Meld Studio
