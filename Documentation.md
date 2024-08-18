@@ -1,10 +1,3 @@
-<details open>
-<summary>Table of Contents</summary>
-
-- [Plugin Settings](#plugin-settings)
-- [Available Actions](#available-actions)
-
-</details>
 
 ## Plugin Settings
 
