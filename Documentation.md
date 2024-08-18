@@ -15,13 +15,17 @@
 
 ### Take Screenshot
 
-![Take Screenshot](https://github.com/user-attachments/assets/566dc883-2f68-4fe6-b0e4-d9781969fc9e)
+![Take Screenshot Action](https://github.com/user-attachments/assets/566dc883-2f68-4fe6-b0e4-d9781969fc9e)
 
 Take a screenshot of the current displayed content inside Meld Studio
 
 ### Show Scene
 
+![Show Scene Action](https://github.com/user-attachments/assets/9c0ddfc0-2750-4226-8ce8-65106fabec83)
+
 Show the specified scene selected in the dropdown
+#### Properties
+* Scene list as created in Meld Studio (displays `Name - Id` since Meld Studio allows the same name on multiple scenes)
 
 ### Toggle Record
 
