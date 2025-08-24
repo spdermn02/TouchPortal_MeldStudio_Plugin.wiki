@@ -31,7 +31,7 @@ Stage the scene to be prepared to switch to it
 ### Show Staged Scene
 Move the scene that was Staged to be live, and the live scene will move to the staged side.
 
-![Show Staged Scene Action](https://github.com/user-attachments/assets/2ac8cb2e-1503-4f47-a7db-d788840c7750
+![Show Staged Scene Action](https://github.com/user-attachments/assets/2ac8cb2e-1503-4f47-a7db-d788840c7750)
 
 ### Toggle Record
 Turn On/Off Recording in Meld Studio
