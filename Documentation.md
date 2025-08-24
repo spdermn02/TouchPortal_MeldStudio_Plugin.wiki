@@ -23,7 +23,7 @@ Show the specified scene selected in the dropdown
 ### Stage Scene
 Stage the scene to be prepared to switch to it
 
-![Stage Scene Action](https://github.com/user-attachments/assets/b4a6760f-9e43-4fc9-ac75-5ceb29b4bb33)
+![Stage Scene Action](https://github.com/user-attachments/assets/093a0200-4183-4ce3-bdda-14d2a2d4f727)
 
 #### Properties
 * Scene list as created in Meld Studio (displays `Name - Id` since Meld Studio allows the same name on multiple scenes)
@@ -31,7 +31,7 @@ Stage the scene to be prepared to switch to it
 ### Show Staged Scene
 Move the scene that was Staged to be live, and the live scene will move to the staged side.
 
-![Show Staged Scene Action](https://github.com/user-attachments/assets/8be41ceb-a908-4fb0-bdaf-f895a50cb2d8)
+![Show Staged Scene Action](https://github.com/user-attachments/assets/2ac8cb2e-1503-4f47-a7db-d788840c7750
 
 ### Toggle Record
 Turn On/Off Recording in Meld Studio
