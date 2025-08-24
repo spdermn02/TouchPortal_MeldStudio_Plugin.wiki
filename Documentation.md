@@ -1,6 +1,7 @@
 
 ## Plugin Settings
 
+* **Meld Studio Websocket IP** - default: 127.0.0.1 - With the ability to set Meld Studio to work across network now, allow for modifying the connection IP Address
 * **Allow Pre-Release of Plugin** - default: Off - If this is toggled On, then releases marked as pre-releases, would be considered when determining if there is a new update or not.
 
 ---
@@ -18,6 +19,19 @@ Show the specified scene selected in the dropdown
 
 #### Properties
 * Scene list as created in Meld Studio (displays `Name - Id` since Meld Studio allows the same name on multiple scenes)
+
+### Stage Scene
+Stage the scene to be prepared to switch to it
+
+![Stage Scene Action](https://github.com/user-attachments/assets/b4a6760f-9e43-4fc9-ac75-5ceb29b4bb33)
+
+#### Properties
+* Scene list as created in Meld Studio (displays `Name - Id` since Meld Studio allows the same name on multiple scenes)
+
+### Show Staged Scene
+Move the scene that was Staged to be live, and the live scene will move to the staged side.
+
+![Show Staged Scene Action](https://github.com/user-attachments/assets/8be41ceb-a908-4fb0-bdaf-f895a50cb2d8)
 
 ### Toggle Record
 Turn On/Off Recording in Meld Studio
