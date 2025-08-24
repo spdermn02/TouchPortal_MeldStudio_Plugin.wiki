@@ -75,7 +75,7 @@ Turn On/Off Streaming in Meld Studio
 ![Track Mute](https://github.com/user-attachments/assets/6a5d3bce-bb3d-4500-b80c-0145901f3c29)
 
 #### Properties
-* Toggle/Mute/Unmute - Action you want to peform on the selected Track
+* Toggle/Mute/Unmute - Action you want to perform on the selected Track
 * Track List - Audio track list setup in Meld Studio
 
 
