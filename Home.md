@@ -19,9 +19,9 @@ show live Meld Studio status on your buttons.
 ## At a glance
 
 - **Scenes** - show, stage, step next/previous, show staged
-- **Stream / Record** - toggle, start or stop; record clips; screenshots (horizontal or vertical); virtual camera
+- **Stream / Record** - toggle, start or stop; record clips; chapter markers; screenshots (horizontal or vertical); virtual camera
 - **Audio** - mute, monitor (cue), volume steps, two-way sliders/dials
-- **Layers & effects** - show/hide/toggle; set position, size, rotation, name, image source, browser URL
+- **Layers & effects** - show/hide/toggle; camera background blur/removal; set position, size, rotation, name, image source, browser URL
 - **Media, replay, widgets** - play/pause/seek, replay control, stopwatch/countdown/subathon/etc. events
 - **States** - current/staged scene, streaming/recording, per-track volume/mute/cue, per-layer visibility and more
 

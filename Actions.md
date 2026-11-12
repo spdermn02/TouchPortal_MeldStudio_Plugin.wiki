@@ -8,9 +8,9 @@ Several actions use **cascading dropdowns**: pick the Scene first and the Layer 
 scene's layers (and Effect list to that layer's effects).
 
 - [Scenes](#scenes): Show Scene, Stage Scene, Show Staged Scene, Transition Stepper
-- [Stream & Record](#stream--record): Go Live, Record, Record Clip, Take Screenshot, Virtual Camera
+- [Stream & Record](#stream--record): Go Live, Record, Record Clip, Chapter Marker, Take Screenshot, Virtual Camera
 - [Audio](#audio): Track Mute, Track Monitor, Track Volume, Track Volume Slider
-- [Layers & Effects](#layers--effects): Layer Visibility, Effect Visibility, Set Layer Property
+- [Layers & Effects](#layers--effects): Layer Visibility, Effect Visibility, Camera Background, Set Layer Property
 - [Media, Replay & Widgets](#media-replay--widgets): Media Control, Replay Control, Widget Control
 
 ---
@@ -78,7 +78,29 @@ Save a clip of the last few seconds (Meld Studio's clip/replay buffer).
 
 | Field | Values |
 |---|---|
-| Seconds | `0`-`90`, whole numbers. `0` = Meld Studio's maximum clip length |
+| Seconds | `0`-`120`, whole numbers. `0` = Meld Studio's maximum clip length |
+
+### Chapter Marker
+Add a chapter marker to the current recording, so your best moments are easy to find when editing.
+
+| Field | Values |
+|---|---|
+| Type | **Quick** - add a marker named `Chapter 1`, `Chapter 2`, ... · **Named (prompt in Meld)** - open Meld Studio's naming prompt on the Meld PC |
+
+- Chapters can't be named from Touch Portal - Meld Studio doesn't accept a name from plugins. Use
+  **Named** if you're at the Meld PC to type it, or **Quick** and rename the chapters in your editor.
+- Meld Studio ignores markers while not recording. Use the **Recording** [state](States#status) to show
+  when the button will do something.
+- Requires plugin v0.0.1-alpha-11+.
+
+#### Where chapters end up
+
+Meld Studio writes each marker to two places:
+
+| Where | Use it with |
+|---|---|
+| Chapters inside the recording (`.mp4`) | Video players: VLC (**Playback → Chapter**), mpv, MPC-HC, and editors that read MP4 chapters |
+| A `.otio` file next to the recording | Editors that import OpenTimelineIO, e.g. DaVinci Resolve - markers land on the timeline at each chapter |
 
 ### Take Screenshot
 Save a screenshot of the current output.
@@ -156,6 +178,19 @@ Enable or disable an effect on a layer.
 | Layer | Layers in the chosen scene |
 | Action | **Toggle** · **Show** · **Hide** |
 | Effect | Effects on the chosen layer |
+
+### Camera Background
+Turn a camera layer's background effect (blur or removal) on or off - the per-layer "Background"
+switch in Meld Studio. Whether it blurs or removes is chosen in Meld Studio's camera settings.
+
+| Field | Values |
+|---|---|
+| Scene | Your Meld Studio scenes |
+| Action | **Toggle** · **Enable** · **Disable** |
+| Layer | Camera layers in the chosen scene that support background effects |
+
+Needs Meld Studio 0.10.7.5 or newer; camera layers on older builds won't appear in the list. Quick
+repeated Toggle presses alternate correctly. Requires plugin v0.0.1-alpha-11+.
 
 ### Set Layer Property
 Change a layer's position, size, rotation, name or content.

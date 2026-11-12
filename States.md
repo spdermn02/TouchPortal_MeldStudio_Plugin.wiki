@@ -49,6 +49,7 @@ Dynamic:
 | Layer Effectively Visible: *layer* | Meld Studio \| Layers | Yes / No - `No` if the layer **or any group it's in** is hidden (v0.0.1-alpha-10+) |
 | Effect Enabled: *effect* | Meld Studio \| Effects | Yes / No |
 | Media Playing: *layer* | Meld Studio \| Media | Yes / No |
+| Camera Background: *layer* | Meld Studio \| Camera | Yes / No - camera layers that support background effects (v0.0.1-alpha-11+) |
 
 Layers inside a group show up as `Group/Layer` names, the same as in Meld Studio. Use **Layer Effectively
 Visible** when you care whether the layer can actually be seen - hiding a group leaves its layers' **Layer
