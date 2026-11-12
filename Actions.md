@@ -197,10 +197,14 @@ switch in Meld Studio. Whether it blurs or removes is chosen in Meld Studio's ca
 Needs Meld Studio 0.10.7.5 or newer; camera layers on older builds won't appear in the list. Quick
 repeated Toggle presses alternate correctly. Requires plugin v0.0.1-alpha-11+.
 
+> **Requires an NVIDIA RTX GPU on Windows.** Meld Studio's background blur/removal needs a supported
+> NVIDIA RTX 2000-series GPU or newer on Windows - older or non-RTX GPUs (including Intel and AMD) aren't
+> supported ([Meld's announcement](https://meldstudio.co/blog/nvidia-powered-background-blur-and-removal-in-meld-studio/)). Meld's post doesn't mention macOS.
+>
 > This switches Meld Studio's per-camera **Background** flag - the same thing Meld's own Stream Deck
-> action does. You'll only see a change once background blur or removal is set up for that camera in
-> Meld Studio (Meld treats blur vs removal as a camera device setting). If the **Camera Background**
-> state changes but your video doesn't, check that setup in Meld Studio.
+> action does. Choose blur or removal in Meld Studio first: select the camera layer, then use the
+> **Background** section below the camera device picker (or the camera settings window). If the
+> **Camera Background** state changes but your video doesn't, check that setup and your GPU.
 
 ### Set Layer Property
 Change a layer's position, size, rotation, name or content.

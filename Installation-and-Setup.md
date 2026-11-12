@@ -50,6 +50,7 @@ A few Meld Studio settings decide what some actions can do:
 |---|---|---|
 | **Clip Length** | Clipping Output | The longest clip **Record Clip** can save. Defaults to 90 seconds - set it to **120 Seconds** to use the plugin's full 0-120 range. A clip asking for more than this gets cut down to it |
 | **Enable Clipping** | Clipping Output | Must be on for **Record Clip** and **Replay Control** to have anything to work with |
+| **Background** (blur/removal) | Camera layer → below the camera device picker | What **Camera Background** turns on/off. Windows needs an NVIDIA RTX 2000-series GPU or newer ([details](https://meldstudio.co/blog/nvidia-powered-background-blur-and-removal-in-meld-studio/)) |
 | **Export OTIO chapter markers** | Recording Output | Writes a `.otio` file next to each recording so **Chapter Marker** markers can be imported into editors like DaVinci Resolve. Chapters are embedded in the `.mp4` either way |
 
 ## Check it works

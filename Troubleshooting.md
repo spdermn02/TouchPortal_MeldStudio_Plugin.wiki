@@ -29,9 +29,15 @@ Meld Studio caps clips at its **Clipping Output → Clip Length** setting (90 se
 ## Camera Background changes the state but the video looks the same
 
 The plugin switched Meld Studio's **Background** flag on that camera layer (the **Camera Background**
-state shows it). The visible blur/removal comes from Meld Studio's camera setup - make sure background
-blur or removal is configured for that camera in Meld Studio, and that you're watching the same camera
-layer/scene you picked in the action.
+state shows it). The visible blur/removal comes from Meld Studio itself:
+
+- **GPU:** on Windows, Meld Studio's background blur/removal needs a supported **NVIDIA RTX 2000-series GPU
+  or newer**. Intel, AMD and non-RTX NVIDIA GPUs aren't supported - the flag flips but nothing changes
+  ([Meld's announcement](https://meldstudio.co/blog/nvidia-powered-background-blur-and-removal-in-meld-studio/)).
+- **Setup:** select the camera layer in Meld Studio and pick blur or removal in the **Background** section
+  below the camera device picker (or the camera settings window). If there's no Background section, your
+  GPU probably isn't supported.
+- Make sure you're watching the same camera layer/scene you picked in the action.
 
 ## Set Layer Property does nothing
 
