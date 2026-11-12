@@ -26,6 +26,13 @@ action (that reloads the Layer list), or restart the plugin.
 Meld Studio caps clips at its **Clipping Output → Clip Length** setting (90 seconds by default). Set it to
 **120 Seconds** to allow the full range, and make sure Meld Studio has been running at least that long.
 
+## Camera Background changes the state but the video looks the same
+
+The plugin switched Meld Studio's **Background** flag on that camera layer (the **Camera Background**
+state shows it). The visible blur/removal comes from Meld Studio's camera setup - make sure background
+blur or removal is configured for that camera in Meld Studio, and that you're watching the same camera
+layer/scene you picked in the action.
+
 ## Set Layer Property does nothing
 
 - Your Meld Studio needs WebChannel API v2 - update Meld Studio. With debug logging on you'll see a

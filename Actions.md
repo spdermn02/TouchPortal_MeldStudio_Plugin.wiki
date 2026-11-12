@@ -197,6 +197,11 @@ switch in Meld Studio. Whether it blurs or removes is chosen in Meld Studio's ca
 Needs Meld Studio 0.10.7.5 or newer; camera layers on older builds won't appear in the list. Quick
 repeated Toggle presses alternate correctly. Requires plugin v0.0.1-alpha-11+.
 
+> This switches Meld Studio's per-camera **Background** flag - the same thing Meld's own Stream Deck
+> action does. You'll only see a change once background blur or removal is set up for that camera in
+> Meld Studio (Meld treats blur vs removal as a camera device setting). If the **Camera Background**
+> state changes but your video doesn't, check that setup in Meld Studio.
+
 ### Set Layer Property
 Change a layer's position, size, rotation, name or content.
 
