@@ -21,6 +21,11 @@ action (that reloads the Layer list), or restart the plugin.
 - **Dial:** its range must be **0-100**. See [Volume Slider & Dial](Volume-Slider-and-Dial#set-it-up).
 - The dB taper is intentional: most of the travel is the usable top 30 dB, like a mixer fader.
 
+## Clips are shorter than the seconds I set
+
+Meld Studio caps clips at its **Clipping Output → Clip Length** setting (90 seconds by default). Set it to
+**120 Seconds** to allow the full range, and make sure Meld Studio has been running at least that long.
+
 ## Set Layer Property does nothing
 
 - Your Meld Studio needs WebChannel API v2 - update Meld Studio. With debug logging on you'll see a

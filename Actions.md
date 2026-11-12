@@ -78,7 +78,11 @@ Save a clip of the last few seconds (Meld Studio's clip/replay buffer).
 
 | Field | Values |
 |---|---|
-| Seconds | `0`-`120`, whole numbers. `0` = Meld Studio's maximum clip length |
+| Seconds | `0`-`120`, whole numbers. `0` = Meld Studio's **Clip Length** setting |
+
+A clip can't be longer than Meld Studio's **Clipping Output → Clip Length** setting (10, 30, 60, 90 or
+120 seconds; 90 by default). Asking for 120 with Clip Length at 90 gives a 90-second clip, so set it to
+**120 Seconds** to use the full range. Meld also needs to have been running that long to have the footage.
 
 ### Chapter Marker
 Add a chapter marker to the current recording, so your best moments are easy to find when editing.
@@ -95,7 +99,8 @@ Add a chapter marker to the current recording, so your best moments are easy to 
 
 #### Where chapters end up
 
-Meld Studio writes each marker to two places:
+Meld Studio writes each marker to two places (the `.otio` file only when **Export OTIO chapter
+markers** is on in Meld Studio's **Recording Output** settings):
 
 | Where | Use it with |
 |---|---|
