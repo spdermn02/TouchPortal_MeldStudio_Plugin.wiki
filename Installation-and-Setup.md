@@ -42,6 +42,16 @@ reachable. Changing the IP reconnects immediately, no restart needed.
 - The websocket is unencrypted and unauthenticated - anyone who can reach that port can control
   Meld Studio. Only do this on a network you trust, never expose it to the internet.
 
+## Recommended Meld Studio settings
+
+A few Meld Studio settings decide what some actions can do:
+
+| Meld Studio setting | Where | Why it matters |
+|---|---|---|
+| **Clip Length** | Clipping Output | The longest clip **Record Clip** can save. Defaults to 90 seconds - set it to **120 Seconds** to use the plugin's full 0-120 range. A clip asking for more than this gets cut down to it |
+| **Enable Clipping** | Clipping Output | Must be on for **Record Clip** and **Replay Control** to have anything to work with |
+| **Export OTIO chapter markers** | Recording Output | Writes a `.otio` file next to each recording so **Chapter Marker** markers can be imported into editors like DaVinci Resolve. Chapters are embedded in the `.mp4` either way |
+
 ## Check it works
 
 Add a button with the **Show Scene** action. If the scene dropdown lists your Meld Studio scenes,
