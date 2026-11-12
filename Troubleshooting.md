@@ -26,7 +26,7 @@ action (that reloads the Layer list), or restart the plugin.
 - Your Meld Studio needs WebChannel API v2 - update Meld Studio. With debug logging on you'll see a
   `needs Meld Studio WebChannel API v2+` warning.
 - Value must be a number for X/Y/Width/Height/Rotation.
-- Name, Image Source, Browser URL, Media Source and Background Effect only support **Set**, not Increase/Decrease.
+- Name, Text, Image Source, Browser URL, Media Source and Background Effect only support **Set**, not Increase/Decrease.
 - Background Effect needs a camera layer, Meld Studio 0.10.7.5+, and a value of `On`, `Off` or `Toggle`.
 
 ## Layer property states don't appear

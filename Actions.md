@@ -165,12 +165,15 @@ Change a layer's position, size, rotation, name or content.
 | Scene | Your Meld Studio scenes |
 | Layer | Layers in the chosen scene |
 | Mode | **Set** · **Increase** · **Decrease** |
-| Property | **X** · **Y** · **Width** · **Height** · **Rotation** · **Name** · **Image Source** · **Browser URL** · **Media Source** · **Background Effect** |
+| Property | **X** · **Y** · **Width** · **Height** · **Rotation** · **Name** · **Text** · **Image Source** · **Browser URL** · **Media Source** · **Background Effect** |
 | Value | The new value, or the amount to increase/decrease by |
 
 - **X, Y, Width, Height, Rotation** work with all three modes. X/Y/Width/Height are rounded to whole
   pixels; Width/Height never go below 1. Rotation keeps decimals.
-- **Name, Image Source, Browser URL, Media Source, Background Effect** only support **Set**.
+- **Name, Text, Image Source, Browser URL, Media Source, Background Effect** only support **Set**.
+- **Text**, **Media Source** and **Background Effect** need plugin v0.0.1-alpha-9 or newer.
+- **Text** changes a text layer's text. Use Touch Portal values to show live info, e.g.
+  `Now playing: ${value:...}`. Not in Meld's API docs, so a future Meld update could change it.
 - **Image Source** and **Media Source** take a normal file path (`C:\Images\frame.png`) or a URL (`file:///...`).
   Media Source swaps the file a media layer plays.
 - **Background Effect** turns a camera layer's background blur/removal on or off. Value: `On`, `Off` or

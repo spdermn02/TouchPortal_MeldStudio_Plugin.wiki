@@ -59,6 +59,7 @@ Only created when **Create Layer Property States** is On in [Settings](Settings)
 | X, Y | Position in pixels |
 | Width, Height | Size in pixels |
 | Rotation | Degrees |
+| Text | The text shown (text layers only) |
 | Image Source | `file:///...` URL (image layers only) |
 | Browser URL | URL (browser layers only) |
 | Media Source | `file:///...` URL (media layers only) |
