@@ -61,6 +61,8 @@ Only created when **Create Layer Property States** is On in [Settings](Settings)
 | Rotation | Degrees |
 | Image Source | `file:///...` URL (image layers only) |
 | Browser URL | URL (browser layers only) |
+| Media Source | `file:///...` URL (media layers only) |
+| Background Effect | Yes / No (camera layers only, Meld Studio 0.10.7.5+) |
 
 ## Replay
 

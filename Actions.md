@@ -165,13 +165,16 @@ Change a layer's position, size, rotation, name or content.
 | Scene | Your Meld Studio scenes |
 | Layer | Layers in the chosen scene |
 | Mode | **Set** · **Increase** · **Decrease** |
-| Property | **X** · **Y** · **Width** · **Height** · **Rotation** · **Name** · **Image Source** · **Browser URL** |
+| Property | **X** · **Y** · **Width** · **Height** · **Rotation** · **Name** · **Image Source** · **Browser URL** · **Media Source** · **Background Effect** |
 | Value | The new value, or the amount to increase/decrease by |
 
 - **X, Y, Width, Height, Rotation** work with all three modes. X/Y/Width/Height are rounded to whole
   pixels; Width/Height never go below 1. Rotation keeps decimals.
-- **Name, Image Source, Browser URL** only support **Set**.
-- **Image Source** takes a normal file path (`C:\Images\frame.png`) or a URL (`file:///...`).
+- **Name, Image Source, Browser URL, Media Source, Background Effect** only support **Set**.
+- **Image Source** and **Media Source** take a normal file path (`C:\Images\frame.png`) or a URL (`file:///...`).
+  Media Source swaps the file a media layer plays.
+- **Background Effect** turns a camera layer's background blur/removal on or off. Value: `On`, `Off` or
+  `Toggle`. Needs Meld Studio 0.10.7.5 or newer.
 - Example: Mode **Increase**, Property **X**, Value `50` slides the layer 50px right each press.
 - Requires a Meld Studio version with WebChannel API v2. On older versions the action does nothing
   and logs a warning - update Meld Studio.
