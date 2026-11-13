@@ -11,7 +11,7 @@ Grab the `.tpp` for your system from the [Releases](https://github.com/spdermn02
 | macOS Apple Silicon (M1 and newer) | `touchportal-meldstudio-plugin-MacOS-arm64-<version>.tpp` |
 | macOS Intel | `touchportal-meldstudio-plugin-MacOS-x64-<version>.tpp` |
 
-Releases are currently alpha pre-releases. Expect rough edges and please report them.
+Grab the latest stable release (v1.0.0 or newer). Pre-releases are marked as such on the Releases page.
 
 ## Install
 

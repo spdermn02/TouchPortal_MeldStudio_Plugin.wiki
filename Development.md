@@ -127,9 +127,10 @@ used instead, because a broken placeholder breaks the action in Touch Portal.
 
 ## Releases
 
-1. Bump `version` in `package.json` and add a section to `CHANGELOG.md`.
+1. Bump `version` in `package.json` (`npm version <x.y.z> --no-git-tag-version`) and add a section to
+   `CHANGELOG.md`. `build-entry` derives the integer `entry.tp` version from it (1.2.3 -> 10203).
 2. Merge to `main`.
-3. Publish a GitHub release (pre-release for alphas) with a `v<version>` tag on that commit.
+3. Publish a GitHub release (mark alpha/beta builds as pre-release) with a `v<version>` tag on that commit.
 
 Publishing triggers the four build workflows (Windows x64/arm64, macOS arm64/x64), which attach their
 `.tpp` files to the release. Only publishing triggers them - re-running a failed job reuses the old
