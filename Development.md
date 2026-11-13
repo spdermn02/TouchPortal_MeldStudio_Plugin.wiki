@@ -38,7 +38,7 @@ src/
   actions/*.ts        One class per action (also owns its states/connector)
   touchPortal/        TpAction base class, TPSettings (plugin settings)
   meldStudio/         Meld types and helpers (getItemsByType, ...)
-  utils/              stateManager, audio dB/fader math, connector shortIds
+  utils/              stateManager, pendingValues, audio dB/fader math, connector shortIds
 builders/
   entry.mjs           Generates base/entry.tp from the action classes
   translations.json   Cached translations used by entry.mjs
@@ -120,10 +120,13 @@ used instead, because a broken placeholder breaks the action in Touch Portal.
 3. Guard every Meld call (`this.$MS?.meld?.x`) - the instance exists before Meld is connected, and the
    `entry.mjs` generator instantiates actions with a mock.
 4. Gate debug logs with `if (DEBUG_MODE)`.
-5. Use `stateManager` for state updates. For per-item states, create them with `createState` on
+5. Meld's session snapshot lags writes by ~600ms+, so never decide a press from the snapshot alone.
+   Read through `pendingValues.get(id, key, snapshotValue)`, record presses with `pendingValues.set`,
+   and prefer idempotent setters (`setMuted`, `setProperty`) over toggles for On/Off-style modes.
+6. Use `stateManager` for state updates. For per-item states, create them with `createState` on
    `sessionChanged` and mark the definition `dynamic: true`.
-6. Switch settings arrive as `"On"`/`"Off"` - read them with `TPSettings.getSwitchSetting()`.
-7. `npm run build-entry`, commit `translations.json`, build a `.tpp` and test in Touch Portal.
+7. Switch settings arrive as `"On"`/`"Off"` - read them with `TPSettings.getSwitchSetting()`.
+8. `npm run build-entry`, commit `translations.json`, build a `.tpp` and test in Touch Portal.
 
 ## Releases
 

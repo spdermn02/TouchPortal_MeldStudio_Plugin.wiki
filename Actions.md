@@ -132,6 +132,8 @@ Mute or unmute an audio track.
 | Action | **Toggle** · **Mute** · **Unmute** |
 | Track | Your Meld Studio audio tracks |
 
+Safe to press quickly or repeatedly - the forced actions never flip it the other way (plugin v1.0.1+).
+
 ### Track Monitor
 Cue (monitor) a track in your headphones.
 
@@ -141,6 +143,8 @@ Cue (monitor) a track in your headphones.
 |---|---|
 | Track | Your Meld Studio audio tracks |
 | Action | **Toggle** · **Cue** · **Uncue** |
+
+Safe to press quickly or repeatedly - the forced actions never flip it the other way (plugin v1.0.1+).
 
 ### Track Volume
 Nudge a track's volume up or down.
@@ -172,6 +176,8 @@ Show or hide a layer.
 | Action | **Toggle** · **Show** · **Hide** |
 | Layer | Layers in the chosen scene |
 
+Safe to press quickly or repeatedly - the forced actions never flip it the other way (plugin v1.0.1+).
+
 ### Effect Visibility
 Enable or disable an effect on a layer.
 
@@ -183,6 +189,8 @@ Enable or disable an effect on a layer.
 | Layer | Layers in the chosen scene |
 | Action | **Toggle** · **Show** · **Hide** |
 | Effect | Effects on the chosen layer |
+
+Safe to press quickly or repeatedly - the forced actions never flip it the other way (plugin v1.0.1+).
 
 ### Camera Background
 Turn a camera layer's background effect (blur or removal) on or off - the per-layer "Background"
